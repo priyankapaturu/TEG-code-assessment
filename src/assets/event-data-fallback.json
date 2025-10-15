@@ -1,0 +1,33 @@
+{
+  "venues": [
+    { "id": 121, "name": "Sydney Opera House" },
+    { "id": 123, "name": "Enmore Theatre" },
+    { "id": 919, "name": "State Theatre" }
+  ],
+  "events": [
+    {
+      "id": 10000,
+      "name": "10cc In Concert",
+      "startDate": "2022-11-10T12:00:00Z",
+      "venueId": 121
+    },
+    {
+      "id": 10001,
+      "name": "Johnny Cash The Concert",
+      "startDate": "2023-03-03T12:00:00Z",
+      "venueId": 123
+    },
+    {
+      "id": 10002,
+      "name": "Play School Live in Concert",
+      "startDate": "2022-10-05T23:00:00Z",
+      "venueId": 123
+    },
+    {
+      "id": 10003,
+      "name": "The Guilty Feminist Live Podcast",
+      "startDate": "2022-07-13T10:30:00Z",
+      "venueId": 919
+    }
+  ]
+}
